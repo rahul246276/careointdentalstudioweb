@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book an Appointment | CarePoint Dental Studio</title>
+    <meta
+      name="description"
+      content="Book a dental appointment at CarePoint Dental Studio. Choose your preferred date and service. We will confirm your visit shortly."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a href="index.html" class="logo-wrap" aria-label="CarePoint Dental Studio home">
+          <img
+            src="care point logo.png"
+            alt="CarePoint Dental Studio logo"
+            class="logo-image"
+          />
+          <div class="logo-text">
+            <span>CarePoint Dental Studio</span>
+            <span>Your Family Dental Clinic</span>
+          </div>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span></span>
+        </button>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="appointment.html" class="active">Appointment</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section aria-labelledby="appointment-heading">
+        <div class="container appointment-layout">
+          <div class="appointment-info">
+            <div class="section-heading" style="text-align: left; margin-bottom: 1.5rem">
+              <h1 id="appointment-heading" class="mt-0">Book an appointment</h1>
+              <p>
+                Share a few quick details and our team will call or message you
+                with a confirmed time, usually within 30 minutes during working
+                hours.
+              </p>
+            </div>
+
+            <ul class="appointment-highlight-list">
+              <li>
+                <span class="appointment-badge">✓</span>
+                <span>Same-day and emergency slots often available</span>
+              </li>
+              <li>
+                <span class="appointment-badge">✓</span>
+                <span>Gentle care for kids, adults and seniors</span>
+              </li>
+              <li>
+                <span class="appointment-badge">✓</span>
+                <span>Transparent treatment plans and costs</span>
+              </li>
+            </ul>
+
+            <div class="appointment-meta">
+              <div>
+                <h3>Clinic hours</h3>
+                <p class="mb-0">Mon – Sat: 9:00 AM – 8:00 PM</p>
+                <p class="mb-0">Sun: By prior appointment only</p>
+              </div>
+              <div>
+                <h3>Need urgent help?</h3>
+                <p class="mb-0">Call: +91-98765-11111</p>
+                <p class="mb-0">We prioritise severe pain and trauma cases.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="appointment-form">
+            <div class="form-shell">
+              <form data-simple-submit aria-label="Appointment form">
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="name">Full name</label>
+                    <input
+                      type="text"
+                      id="name"
+                      name="name"
+                      autocomplete="name"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="phone">Phone number</label>
+                    <input
+                      type="tel"
+                      id="phone"
+                      name="phone"
+                      autocomplete="tel"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="email">Email</label>
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      autocomplete="email"
+                    />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="service">Select service</label>
+                    <select id="service" name="service">
+                      <option value="">Choose an option</option>
+                      <option>Checkup &amp; Cleaning</option>
+                      <option>Fillings / Restorations</option>
+                      <option>Root Canal Treatment</option>
+                      <option>Braces / Aligners</option>
+                      <option>Teeth Whitening</option>
+                      <option>Implants / Dentures</option>
+                      <option>Other</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="date">Preferred date</label>
+                    <input type="date" id="date" name="date" required />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="message">Additional details</label>
+                    <textarea
+                      id="message"
+                      name="message"
+                      rows="3"
+                      placeholder="Tell us about your concern or pain, if any."
+                    ></textarea>
+                  </div>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">
+                    Submit request
+                  </button>
+                  <p class="form-note">
+                    We never share your contact details. A team member will call
+                    or email you to confirm your visit.
+                  </p>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-inner">
+          <div class="footer-brand-section">
+            <div class="logo-wrap">
+              <img
+                src="care point logo.png"
+                alt="CarePoint Dental Studio logo"
+                class="logo-image"
+              />
+              <div class="logo-text">
+                <span>CarePoint Dental Studio</span>
+                <span>Where healthy smiles begin</span>
+              </div>
+            </div>
+            <p class="footer-brand-text">
+              Comprehensive dental care including checkups, root canal
+              treatment, braces, implants, and cosmetic dentistry — delivered
+              with compassion and clinical precision.
+            </p>
+          </div>
+
+          <div class="footer-column" aria-label="Footer navigation">
+            <h4>Clinic</h4>
+            <ul>
+              <li><a href="about.html">About us</a></li>
+              <li><a href="services.html">Our services</a></li>
+              <li><a href="appointment.html">Book appointment</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Visit</h4>
+            <ul>
+              <li>Mon – Sat: 9:00 AM – 8:00 PM</li>
+              <li>Sun: By prior appointment</li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Connect</h4>
+            <div class="social-links">
+              <a
+                href="https://wa.me/919876500000"
+                target="_blank"
+                rel="noopener"
+                aria-label="Chat with CarePoint Dental Studio on WhatsApp"
+                class="social-link whatsapp"
+              >
+                <span class="social-icon">WA</span>
+                <span class="footer-social-label">WhatsApp</span>
+              </a>
+              <a
+                href="https://www.instagram.com/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Visit CarePoint Dental Studio on Instagram"
+                class="social-link instagram"
+              >
+                <span class="social-icon">IG</span>
+                <span class="footer-social-label">Instagram</span>
+              </a>
+              <a
+                href="https://www.facebook.com/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Visit CarePoint Dental Studio on Facebook"
+                class="social-link facebook"
+              >
+                <span class="social-icon">FB</span>
+                <span class="footer-social-label">Facebook</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-copyright">
+            <span class="copyright-symbol">© 2025 <span class="copyright-text">CarePoint Dental Studio</span> • <span class="copyright-reserved">All Rights Reserved</span>
+          </div>
+          <div class="footer-credit-line">
+            <span class="footer-divider">•</span>
+            <span class="footer-credit-text">Designed &amp; developed by</span>
+            <a href="https://anrasolutions.com/" target="_blank" rel="noopener" class="footer-credit-link">Anra Solutions Pvt Ltd</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <a
+      href="https://wa.me/919876500000"
+      class="floating-whatsapp"
+      target="_blank"
+      rel="noopener"
+      aria-label="Chat on WhatsApp"
+    >
+      <span class="floating-whatsapp-icon">💬</span>
+      <span class="floating-whatsapp-text">WhatsApp</span>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+  </html>
+
+

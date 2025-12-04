@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | CarePoint Dental Studio</title>
+    <meta
+      name="description"
+      content="Contact CarePoint Dental Studio. View our address, phone and email, or send us a message using the contact form."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a href="index.html" class="logo-wrap" aria-label="CarePoint Dental Studio home">
+          <img
+            src="care point logo.png"
+            alt="CarePoint Dental Studio logo"
+            class="logo-image"
+          />
+          <div class="logo-text">
+            <span>CarePoint Dental Studio</span>
+            <span>Your Family Dental Clinic</span>
+          </div>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span></span>
+        </button>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="appointment.html">Appointment</a>
+          <a href="contact.html" class="active">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section aria-labelledby="contact-heading">
+        <div class="container contact-layout">
+          <div>
+            <div class="section-heading" style="text-align: left; margin-bottom: 1.75rem">
+              <h1 id="contact-heading" class="mt-0" style="font-size: 2.5rem; color: #00528c; margin-bottom: 1rem;">Get in touch</h1>
+              <p style="font-size: 1.1rem; color: #6c7a8a; line-height: 1.8;">
+                Have a question or need urgent dental advice? Reach out and our friendly team will respond as quickly as possible.
+              </p>
+            </div>
+
+            <div class="contact-card" aria-label="Clinic contact information">
+              <div class="contact-item">
+                <div class="contact-badge">📍</div>
+                <div>
+                  <h3>Clinic address</h3>
+                  <p>
+                    123 Smile Avenue, 2nd Floor<br />
+                    Dental Plaza, City Center, 000000
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-badge">📞</div>
+                <div>
+                  <h3>Phone</h3>
+                  <p>
+                    <strong>Reception:</strong> <a href="tel:+919876500000" class="phone-link">+91-9876500000</a><br />
+                    <strong>Emergency:</strong> <a href="tel:+919876511111" class="phone-link">+91-9876511111</a><br />
+                    <strong>Appointment:</strong> <a href="tel:+919876522222" class="phone-link">+91-9876522222</a>
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-badge">✉️</div>
+                <div>
+                  <h3>Email</h3>
+                  <p>hello@carepointdentalstudio.com</p>
+                </div>
+              </div>
+
+              <div class="map-placeholder" aria-hidden="true">
+                <img
+                  src="https://images.pexels.com/photos/7578809/pexels-photo-7578809.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="Map placeholder for the clinic location"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="form-shell">
+              <h2 class="mb-3" style="font-size: 1.8rem; color: #00528c;">Send us a message</h2>
+              <p class="mb-4" style="color: #6c7a8a; font-size: 1rem; line-height: 1.8;">
+                Have questions? Use the form below to ask about treatments, insurance, or appointments. Our team will respond within one working day.
+              </p>
+
+              <form data-simple-submit aria-label="Contact form">
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="c-name">Full name</label>
+                    <input
+                      type="text"
+                      id="c-name"
+                      name="name"
+                      autocomplete="name"
+                      required
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="c-email">Email</label>
+                    <input
+                      type="email"
+                      id="c-email"
+                      name="email"
+                      autocomplete="email"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="c-phone">Phone</label>
+                    <input
+                      type="tel"
+                      id="c-phone"
+                      name="phone"
+                      autocomplete="tel"
+                      placeholder="+91-9876500000"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="c-subject">Subject</label>
+                    <input
+                      type="text"
+                      id="c-subject"
+                      name="subject"
+                      placeholder="Treatment enquiry, feedback, etc."
+                    />
+                  </div>
+                  <div class="form-group" style="grid-column: 1 / -1">
+                    <label for="c-message">Message</label>
+                    <textarea
+                      id="c-message"
+                      name="message"
+                      rows="4"
+                      required
+                    ></textarea>
+                  </div>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">
+                    Send message
+                  </button>
+                  <p class="form-note">
+                    We respect your privacy. Your information is only used to
+                    respond to your enquiry.
+                  </p>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-inner">
+          <div class="footer-brand-section">
+            <div class="logo-wrap">
+              <img
+                src="care point logo.png"
+                alt="CarePoint Dental Studio logo"
+                class="logo-image"
+              />
+              <div class="logo-text">
+                <span>CarePoint Dental Studio</span>
+                <span>Where healthy smiles begin</span>
+              </div>
+            </div>
+            <p class="footer-brand-text">
+              Comprehensive dental care including checkups, root canal
+              treatment, braces, implants, and cosmetic dentistry — delivered
+              with compassion and clinical precision.
+            </p>
+          </div>
+
+          <div class="footer-column" aria-label="Footer navigation">
+            <h4>Clinic</h4>
+            <ul>
+              <li><a href="about.html">About us</a></li>
+              <li><a href="services.html">Our services</a></li>
+              <li><a href="appointment.html">Book appointment</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Visit</h4>
+            <ul>
+              <li>Mon – Sat: 9:00 AM – 8:00 PM</li>
+              <li>Sun: By prior appointment</li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Connect</h4>
+            <div class="social-links">
+              <a
+                href="https://wa.me/919876500000"
+                target="_blank"
+                rel="noopener"
+                aria-label="Chat with CarePoint Dental Studio on WhatsApp"
+                class="social-link whatsapp"
+              >
+                <span class="social-icon">WA</span>
+                <span class="footer-social-label">WhatsApp</span>
+              </a>
+              <a
+                href="https://www.instagram.com/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Visit CarePoint Dental Studio on Instagram"
+                class="social-link instagram"
+              >
+                <span class="social-icon">IG</span>
+                <span class="footer-social-label">Instagram</span>
+              </a>
+              <a
+                href="https://www.facebook.com/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Visit CarePoint Dental Studio on Facebook"
+                class="social-link facebook"
+              >
+                <span class="social-icon">FB</span>
+                <span class="footer-social-label">Facebook</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-copyright">
+            <span class="copyright-symbol">© 2025 <span class="copyright-text">CarePoint Dental Studio</span> • <span class="copyright-reserved">All Rights Reserved</span>
+          </div>
+          <div class="footer-credit-line">
+            <span class="footer-divider">•</span>
+            <span class="footer-credit-text">Designed &amp; developed by</span>
+            <a href="https://anrasolutions.com/" target="_blank" rel="noopener" class="footer-credit-link">Anra Solutions Pvt Ltd</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <a
+      href="https://wa.me/919876500000"
+      class="floating-whatsapp"
+      target="_blank"
+      rel="noopener"
+      aria-label="Chat on WhatsApp"
+    >
+      <span class="floating-whatsapp-icon">💬</span>
+      <span class="floating-whatsapp-text">WhatsApp</span>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+  </html>
+
